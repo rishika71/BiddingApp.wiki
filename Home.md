@@ -34,3 +34,14 @@ Welcome to the Auction App wiki!
 > Data fields - name (string), created_at (server timestamp), bids (array), winningBid (string)
 - History collection contains all the transaction information between users.
 > Data fields - amount (string), created_at (server timestamp), seller (string)
+
+Uses Firebase Cloud Functions for a serverless framework. 
+The Firebase callable functions include:
+
+> createUserProfile({balance, fname, lname}) - Creates a user profile
+> addMoney({amount}) - Adds money to user's account.
+> postNewItem({item_name, start, minFinalBid}) - Posts a new item for auction
+> bidOnItem({itemId, bid}) - puts a Bid on an item
+> acceptBidOnItem({itemId}) - Accepts the current highest bid for an item
+> cancelItem({itemId}) - Removes a bid for an item
+
